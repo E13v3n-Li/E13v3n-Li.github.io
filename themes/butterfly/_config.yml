@@ -55,10 +55,10 @@ social:
 # Image Settings
 # --------------------------------------
 
-favicon: /img/head.jpg
+favicon: /img/head.png
 
 avatar:
-  img: /img/head.jpg
+  img: /img/head.png
   effect: false
 
 # Disable all banner images
@@ -535,7 +535,7 @@ comments:
   # Leave it empty if you don't need comments
   # Choose: Disqus/Disqusjs/Livere/Gitalk/Valine/Waline/Utterances/Facebook Comments/Twikoo/Giscus/Remark42/Artalk
   # Format of two comments system : Disqus,Waline
-  use:
+  use: Giscus
   # Display the comment name next to the button
   text: true
   # Lazyload: The comment system will be load when comment element enters the browser's viewport.
@@ -632,14 +632,19 @@ twikoo:
 # Giscus
 # https://giscus.app/
 giscus:
-  repo:
-  repo_id:
-  category_id:
+  repo: E13v3n-Li/E13v3n-Li.github.io
+  repo_id: R_kgDOT9Jklw
+  category: General
+  category_id: DIC_kwDOT9Jkl84DDyZp
   light_theme: light
   dark_theme: dark
-  js:
   option:
-
+    mapping: pathname
+    strict: 0
+    reactions-enabled: true
+    emit-metadata: false
+    input-position: bottom
+    lang: zh-CN
 # Remark42
 # https://remark42.com/docs/configuration/frontend/
 remark42:
